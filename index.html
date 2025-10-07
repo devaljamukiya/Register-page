@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Page</title>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/register.css" />
+ 
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="header-name">Register Form</h1>
+
+    <p class="alert" >* Denotes Required Inputs</p>
+    <form action="" name="register-form">
+      <div class="row">
+   
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label" for="name">Name <span class="span">*</span></label>
+            <input type="text" id="name" class="form-control" placeholder="Name"  />
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="email">Email <span class="span">*</span> </label>
+            <input type="email" id="email" class="form-control" placeholder="Email"  />
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="phone">Phone <span class="span">*</span></label>
+            <input type="tel" id="phone" class="form-control" placeholder="Phone"  />
+          </div>
+          <div class="g-recaptcha" data-sitekey="6LcePAATAAAAAGPRWgx90814DTjgt5sXnNbV5WaW"></div>
+        </div>
+
+   
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label" for="upload">Upload File</label>
+            <input type="file" id="upload" class="form-control" />
+            File Size limit: 5MB, formats allowed: .doc, .docx, .pdf
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="message">Message <span class="span">*</span></label>
+            <textarea id="message" class="form-control" placeholder="Message" rows="4" ></textarea>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" id="privacy" class="form-check-input"  />
+            <label class="form-check-label" for="privacy">
+              I have read and accept the Privacy Policy
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-submit">Send Message</button>
+    </form>
+  </div>
+
+  
+  <script src='https://www.google.com/recaptcha/api.js'></script>
+</body>
+</html>

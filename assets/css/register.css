@@ -1,0 +1,35 @@
+
+.container {
+    padding: 50px;
+    max-width: 900px;
+    margin: auto;
+    
+  }
+  .alert{
+    color: red;
+    text-align: end;
+  }
+  
+
+  .header-name {
+    margin-bottom: 30px;
+    text-transform: capitalize;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .btn-submit {
+    background-color: #7a6233;
+    color: #fff;
+    padding: 10px 30px;
+    font-weight: 500;
+    border: none;
+    margin-top: 20px;
+  }
+
+  .btn-submit:hover {
+    background-color: #5e4a28;
+  }
+span{
+    color: red;
+}
